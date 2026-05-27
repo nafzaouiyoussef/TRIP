@@ -1,0 +1,6 @@
+{
+  "name": "Andaman to Lumpur",
+  "description": "A polished, single-page travel website for a 14-day trip to Thailand and Malaysia for two friends on a budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
