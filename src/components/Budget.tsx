@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { FadeIn } from './FadeIn';
 import { motion, AnimatePresence } from 'motion/react';
-import { DollarSign, Percent, RefreshCw, Calculator, HelpCircle } from 'lucide-react';
+import { DollarSign, Percent, RefreshCw, Calculator, HelpCircle, Sparkles } from 'lucide-react';
 
 export function Budget() {
   // Slider states
